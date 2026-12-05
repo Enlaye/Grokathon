@@ -4,7 +4,7 @@
 
 **Saturday, December 5, 2026 · Enlaye office, 114 Western Ave, Allston, MA 02134 · All times Eastern Time (ET)**
 
-Sponsored by Grok Bot. Cohosted by [Enlaye](https://www.enlaye.com) and La French Tech Boston.
+Sponsored by Grok Bot. Cohosted by [Enlaye](https://www.enlaye.com) and [La French Tech Boston](https://frenchtech-boston.com/).
 
 Two real problems from Massachusetts public owners, the data to start from, and one day to build an AI agent that helps. We give you the problems, not the solutions.
 
